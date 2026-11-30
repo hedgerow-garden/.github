@@ -1,0 +1,13 @@
+# Contributing to Hedgerow
+
+Thanks for helping. Each repository's own CONTRIBUTING guide has the details:
+
+- **The app:** [hedgerow's CONTRIBUTING](https://github.com/hedgerow-garden/hedgerow/blob/main/CONTRIBUTING.md)
+  covers setup, tests, and how changes get in.
+- **Plant data:** [hedgerow-data's CONTRIBUTING](https://github.com/hedgerow-garden/hedgerow-data/blob/main/CONTRIBUTING.md).
+  Each crop is one YAML file, and every value names its source.
+
+In every repository: changes reach `main` through a pull request whose checks
+pass, bugs go in issues, and questions go in
+[Discussions](https://github.com/hedgerow-garden/hedgerow/discussions).
+Everyone follows the [code of conduct](CODE_OF_CONDUCT.md).
