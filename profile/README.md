@@ -33,7 +33,7 @@ Organic options come first wherever advice names a product.
   ([contributing to the dataset](https://github.com/hedgerow-garden/hedgerow-data/blob/main/CONTRIBUTING.md)).
 - **Work on the app:** read
   [CONTRIBUTING](https://github.com/hedgerow-garden/hedgerow/blob/main/CONTRIBUTING.md)
-  and the [roadmap](https://github.com/hedgerow-garden/hedgerow/blob/main/docs/roadmap.md).
+  and the [roadmap](https://github.com/orgs/hedgerow-garden/projects/1).
 - **Ask or suggest:** [Discussions](https://github.com/hedgerow-garden/hedgerow/discussions).
 
 Everyone taking part follows the [code of conduct](https://github.com/hedgerow-garden/.github/blob/main/CODE_OF_CONDUCT.md).
